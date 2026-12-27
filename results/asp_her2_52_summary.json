@@ -1,0 +1,18 @@
+{
+  "cohort": "IHC4BC-HER2",
+  "generator": "asp_cut (v2, 20 ep/fold, 2-fold grouped OOF)",
+  "n_slides": 52,
+  "n_positive": 18,
+  "n_negative": 34,
+  "bootstrap_reps": 4000,
+  "seed": 42,
+  "ruifrok_johnston_hed": {
+    "auroc": 0.7271,
+    "ci95": [0.5677, 0.8655]
+  },
+  "legacy_od_formula": {
+    "auroc": 0.7239,
+    "ci95": [0.5637, 0.8639]
+  },
+  "comparison_notes": "ResUNet v1 achieved HED AUROC 0.7484 [0.600, 0.881], legacy 0.7467 [0.598, 0.879]; paired H&E control HED 0.4069 [0.248, 0.573], legacy 0.3644 [0.203, 0.539]. Sharp adversarial/PatchNCE translation exhibits the realism-vs-intensity-calibration trade-off; non-DAB independent Phikon-v1 evaluation pending feature extraction."
+}

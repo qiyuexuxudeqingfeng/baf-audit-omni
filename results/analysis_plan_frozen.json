@@ -1,0 +1,67 @@
+{
+  "plan_version": "v2.0-frozen",
+  "frozen_date": "2026-12-20",
+  "target_tier": "CAS Zone 2 (CMPB / CIBM / BSPC)",
+  "compute_policy": {
+    "primary_workhorse": "Local RTX 4060 Ti 16 GB (bf16, 24/7)",
+    "colab_cu_remaining": 200,
+    "colab_cu_hard_cap": 160,
+    "colab_cu_reserve": 40,
+    "daily_traffic_cap_gb": 10
+  },
+  "statistical_unit": "WSI / patient_id",
+  "bootstrap": {
+    "method": "cluster_bootstrap_paired",
+    "n_boot": 4000,
+    "seed": 42,
+    "ci_level": 0.95
+  },
+  "cohorts": {
+    "IHC4BC-HER2": {"marker": "HER2", "n_wsi": 52, "n_patches": 16287, "cv": "2-fold grouped mirror"},
+    "IHC4BC-ER": {"marker": "ER", "n_wsi": 59, "n_patches": 14413, "cv": "2-fold grouped mirror"},
+    "HER2match": {"marker": "HER2", "n_wsi": 17, "n_patches": 8389, "cv": "3-fold grouped"},
+    "MIST-HER2": {"marker": "HER2", "n_wsi": 61, "n_patches": 5642, "cv": "strictly external zero-shot (FOV-matched 256px)"},
+    "BCI-HER2_optional": {"marker": "HER2 (0/1+/2+/3+)", "status": "download scheduled Day 2 under 10GB/day cap"}
+  },
+  "generators": [
+    {"id": "resunet", "type": "CNN L1/SSIM (v1 baseline)", "resolution": 256},
+    {"id": "asp_cut", "type": "Adaptive Supervised PatchNCE GAN (MICCAI 2023)", "resolution": 256},
+    {"id": "bbdm", "type": "Exact-Endpoint Brownian Bridge Diffusion (CVPR 2023, K=4 sampling)", "resolution": 256}
+  ],
+  "anti_leakage_invariants": [
+    "No WSI appears in both train and eval for G_fwd, G_rev, or Auditor Head B.",
+    "G_rev is trained strictly on real paired (IHC -> H&E) decoupled from every forward generator.",
+    "Downstream clinical proxy scorer (frozen foundation model probe) is trained strictly on real IHC only.",
+    "All 3 generators are evaluated at a unified 256x256 resolution and identical WSI folds.",
+    "No target-cohort reference IHC is used for Head A/B features or unsupervised stain normalization fitting."
+  ],
+  "primary_endpoints": {
+    "head_a_domain_shift": [
+      "Slide-level OOD detection AUROC (IHC4BC in-domain vs MIST-HER2 / HER2match external)",
+      "Correlation between unsupervised shift score and slide-level calibration bias |mean_vDAB - mean_rDAB|"
+    ],
+    "head_b_within_wsi_fidelity": [
+      "Within-WSI de-meaned Spearman rho (patch rank fidelity)",
+      "Within-WSI L3 AUROC (top 20% highest-error patches inside each slide)",
+      "Selective review AURC and residual error reduction at 80% coverage (20% flagged for pathologist review)"
+    ],
+    "clinical_proxy": [
+      "52-slide IHC4BC-HER2 AUROC with paired H&E scalar control (delta AUROC CI > 0)",
+      "Frozen foundation-model independent scorer rank/AUC agreement (real IHC vs vIHC across 3 generators)",
+      "BCI-HER2 0/1+/2+/3+ ordinal QWK / macro-AUROC (if downloaded Day 2)"
+    ]
+  },
+  "mandatory_baselines": [
+    "Random ranking",
+    "Patch brightness (vIHC mean intensity)",
+    "Raw virtual DAB scalar",
+    "Legacy v1 ResNet50+FPN+LR QC",
+    "Single-modality ablations (FM-only, G_rev-only, BBDM-unc-only)",
+    "Objective ablation (MSE global loss vs Within-WSI Pairwise Ranking + Brightness-Orthogonality loss)"
+  ],
+  "go_no_go_gates": {
+    "gate_1_day3": "ASP and exact-BBDM 5% smoke previews sharp, non-black, finite losses, leakage=0.",
+    "gate_2_day7": "All 3 generators exported on IHC4BC-HER2 (2-fold) and MIST-HER2; Colab CU <= 160.",
+    "gate_3_day11": "Head B outperforms Brightness AND legacy QC on external cohort (MIST-HER2) and OOF IHC4BC-HER2 with 95% paired bootstrap CI excluding 0; otherwise pivot headline to Head A safety gate + cross-generator shortcut audit."
+  }
+}
