@@ -1,0 +1,30 @@
+{
+  "audit": "Official MIST benchmark public train/val split WSI overlap (filename prefix before first underscore)",
+  "cohorts": {
+    "MIST-HER2": {
+      "n_train_wsis": 61,
+      "n_val_wsis": 60,
+      "n_overlap_wsis": 60,
+      "overlap_fraction_of_val": 1.0
+    },
+    "MIST-ER": {
+      "n_pairs": 5153,
+      "n_wsis": 56,
+      "n_overlap_wsis": 55,
+      "overlap_fraction_of_wsis": 0.9821
+    },
+    "MIST-Ki67": {
+      "n_pairs": 5361,
+      "n_wsis": 56,
+      "n_overlap_wsis": 56,
+      "overlap_fraction_of_wsis": 1.0
+    },
+    "MIST-PR": {
+      "n_pairs": 5139,
+      "n_wsis": 56,
+      "n_overlap_wsis": 55,
+      "overlap_fraction_of_wsis": 0.9821
+    }
+  },
+  "protocol_consequence": "All official MIST cohorts are treated strictly as external_test; official MICCAI 2023 MIST-trained ASP generators are evaluated strictly zero-shot on non-MIST cohorts (IHC4BC-HER2, IHC4BC-ER, HER2match)."
+}

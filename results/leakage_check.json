@@ -1,0 +1,187 @@
+{
+  "all_checks_ok": true,
+  "total_patches": 44731,
+  "total_missing_pairs": 0,
+  "leakage_checks": [
+    {
+      "check": "IHC4BC-HER2:fold0_train_vs_eval",
+      "n_train_wsi": 26,
+      "n_eval_wsi": 26,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "IHC4BC-HER2:fold1_train_vs_eval",
+      "n_train_wsi": 26,
+      "n_eval_wsi": 26,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "IHC4BC-HER2:eval_fold0_vs_fold1",
+      "n_train_wsi": 26,
+      "n_eval_wsi": 26,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "IHC4BC-ER:fold0_train_vs_eval",
+      "n_train_wsi": 35,
+      "n_eval_wsi": 24,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "IHC4BC-ER:fold1_train_vs_eval",
+      "n_train_wsi": 24,
+      "n_eval_wsi": 35,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "IHC4BC-ER:eval_fold0_vs_fold1",
+      "n_train_wsi": 24,
+      "n_eval_wsi": 35,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:fold0_train_vs_eval",
+      "n_train_wsi": 11,
+      "n_eval_wsi": 6,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:fold1_train_vs_eval",
+      "n_train_wsi": 11,
+      "n_eval_wsi": 6,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:fold2_train_vs_eval",
+      "n_train_wsi": 12,
+      "n_eval_wsi": 5,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:eval_fold0_vs_fold1",
+      "n_train_wsi": 6,
+      "n_eval_wsi": 6,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:eval_fold0_vs_fold2",
+      "n_train_wsi": 6,
+      "n_eval_wsi": 5,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "HER2match:eval_fold1_vs_fold2",
+      "n_train_wsi": 6,
+      "n_eval_wsi": 5,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "MIST-HER2:strictly_external",
+      "n_train_wsi": 0,
+      "n_eval_wsi": 61,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "cross_cohort:IHC4BC-HER2_vs_HER2match",
+      "n_train_wsi": 52,
+      "n_eval_wsi": 17,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "cross_cohort:IHC4BC-HER2_vs_MIST-HER2",
+      "n_train_wsi": 52,
+      "n_eval_wsi": 61,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    },
+    {
+      "check": "cross_cohort:HER2match_vs_MIST-HER2",
+      "n_train_wsi": 17,
+      "n_eval_wsi": 61,
+      "n_overlap": 0,
+      "overlap_ids": [],
+      "ok": true
+    }
+  ],
+  "cohorts": {
+    "HER2match": {
+      "marker": "HER2",
+      "role": "in_domain_3fold",
+      "n_patches": 8389,
+      "n_missing": 0,
+      "n_wsi": 17,
+      "folds": {
+        "0": 3178,
+        "1": 2375,
+        "2": 2836
+      }
+    },
+    "IHC4BC-ER": {
+      "marker": "ER",
+      "role": "in_domain_2fold",
+      "n_patches": 14413,
+      "n_missing": 0,
+      "n_wsi": 59,
+      "folds": {
+        "0": 5392,
+        "1": 9021
+      }
+    },
+    "IHC4BC-HER2": {
+      "marker": "HER2",
+      "role": "in_domain_2fold",
+      "n_patches": 16287,
+      "n_missing": 0,
+      "n_wsi": 52,
+      "folds": {
+        "0": 7039,
+        "1": 9248
+      }
+    },
+    "MIST-HER2": {
+      "marker": "HER2",
+      "role": "external_test",
+      "n_patches": 5642,
+      "n_missing": 0,
+      "n_wsi": 61,
+      "folds": {
+        "-1": 5642
+      }
+    }
+  },
+  "new_datasets_file_counts": {
+    "bci_her2": 0,
+    "mist_er": 0,
+    "mist_ki67": 0,
+    "mist_pr": 0
+  }
+}

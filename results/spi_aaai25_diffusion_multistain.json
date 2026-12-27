@@ -1,0 +1,117 @@
+{
+  "n_patches": 36,
+  "stains": {
+    "MAS": {
+      "description": "Masson's Trichrome (Blue/Red)",
+      "UMDST_AAAI22": {
+        "gray_ssim_vs_he": 0.926,
+        "lap_sharpness": 1992.6,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.6657,
+          "phikonv2": 0.5452,
+          "midnight": 0.666
+        },
+        "unsupervised_svd_mean": 0.9121,
+        "hardcoded_dab_mean": 0.0266,
+        "svd_vs_dab_ratio": 34.3,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": 0.4366,
+          "brightness_rho": -0.0556,
+          "hardcoded_dab_rho": 0.3429
+        }
+      },
+      "StainPromptInversion_AAAI25_Diff": {
+        "gray_ssim_vs_he": 0.8372,
+        "lap_sharpness": 1613.0,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.4544,
+          "phikonv2": 0.325,
+          "midnight": 0.4721
+        },
+        "unsupervised_svd_mean": 0.864,
+        "hardcoded_dab_mean": 0.046,
+        "svd_vs_dab_ratio": 18.79,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": 0.8075,
+          "brightness_rho": 0.4229,
+          "hardcoded_dab_rho": 0.3822
+        }
+      }
+    },
+    "PAS": {
+      "description": "Periodic Acid-Schiff (Magenta)",
+      "UMDST_AAAI22": {
+        "gray_ssim_vs_he": 0.9225,
+        "lap_sharpness": 1055.2,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.6181,
+          "phikonv2": 0.4612,
+          "midnight": 0.7602
+        },
+        "unsupervised_svd_mean": 0.4645,
+        "hardcoded_dab_mean": 0.0125,
+        "svd_vs_dab_ratio": 37.1,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": -0.0257,
+          "brightness_rho": -0.6561,
+          "hardcoded_dab_rho": -0.5218
+        }
+      },
+      "StainPromptInversion_AAAI25_Diff": {
+        "gray_ssim_vs_he": 0.9413,
+        "lap_sharpness": 2350.2,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.631,
+          "phikonv2": 0.4928,
+          "midnight": 0.7765
+        },
+        "unsupervised_svd_mean": 0.6371,
+        "hardcoded_dab_mean": 0.0223,
+        "svd_vs_dab_ratio": 28.63,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": -0.1987,
+          "brightness_rho": -0.3313,
+          "hardcoded_dab_rho": -0.4036
+        }
+      }
+    },
+    "PASM": {
+      "description": "Jones / PAS-Methenamine Silver (Black)",
+      "UMDST_AAAI22": {
+        "gray_ssim_vs_he": 0.7891,
+        "lap_sharpness": 2887.3,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.4647,
+          "phikonv2": 0.3682,
+          "midnight": 0.5534
+        },
+        "unsupervised_svd_mean": 1.3029,
+        "hardcoded_dab_mean": 0.0359,
+        "svd_vs_dab_ratio": 36.28,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": 0.6523,
+          "brightness_rho": 0.104,
+          "hardcoded_dab_rho": -0.4165
+        }
+      },
+      "StainPromptInversion_AAAI25_Diff": {
+        "gray_ssim_vs_he": 0.7723,
+        "lap_sharpness": 3900.7,
+        "cos_he_vstain_3fm": {
+          "phikonv1": 0.3815,
+          "phikonv2": 0.3182,
+          "midnight": 0.495
+        },
+        "unsupervised_svd_mean": 1.1824,
+        "hardcoded_dab_mean": 0.0524,
+        "svd_vs_dab_ratio": 22.58,
+        "audit_structural_drift_v1": {
+          "baf_omni_zerotrain_rho": 0.8317,
+          "brightness_rho": 0.2924,
+          "hardcoded_dab_rho": -0.017
+        }
+      }
+    }
+  },
+  "elapsed_sec": 2292.5
+}
