@@ -1,0 +1,562 @@
+[
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "resunet",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": 0.1349252088994376,
+    "rho_grev_resunet_l1": 0.17122760390800928,
+    "delta_asp_minus_resunet": -0.03630239500857169,
+    "ci95": [
+      -0.11287362875881436,
+      0.032779497002077766
+    ],
+    "rho_grev_asp_ssim": 0.12202264114498798,
+    "rho_grev_asp_grad": 0.15446671881202545
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "resunet",
+    "target": "dab_under",
+    "rho_grev_asp_l1": -0.009357559401165965,
+    "rho_grev_resunet_l1": 0.0604708199348916,
+    "delta_asp_minus_resunet": -0.06982837933605757,
+    "ci95": [
+      -0.14865327065084466,
+      0.003942737862474487
+    ],
+    "rho_grev_asp_ssim": -0.0022815217623938537,
+    "rho_grev_asp_grad": -0.003748981114532761
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "resunet",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.11437236634572834,
+    "rho_grev_resunet_l1": -0.023338529569335666,
+    "delta_asp_minus_resunet": 0.13771089591506402,
+    "ci95": [
+      0.07616328102661858,
+      0.20329544340566247
+    ],
+    "rho_grev_asp_ssim": 0.20431571138656693,
+    "rho_grev_asp_grad": 0.020409255259877423
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "resunet",
+    "target": "err_v1",
+    "rho_grev_asp_l1": 0.13328354710608403,
+    "rho_grev_resunet_l1": 0.052282957440099725,
+    "delta_asp_minus_resunet": 0.0810005896659843,
+    "ci95": [
+      0.015751777033647225,
+      0.15036996609969874
+    ],
+    "rho_grev_asp_ssim": 0.31240070824962307,
+    "rho_grev_asp_grad": 0.02010315780849386
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": 0.055215919315870825,
+    "rho_grev_resunet_l1": 0.1043500350146917,
+    "delta_asp_minus_resunet": -0.04913411569882088,
+    "ci95": [
+      -0.10593431534629623,
+      0.00827620026112135
+    ],
+    "rho_grev_asp_ssim": -0.09337342657765292,
+    "rho_grev_asp_grad": 0.01971960123822007
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.051789304371349626,
+    "rho_grev_resunet_l1": 0.12236567508686931,
+    "delta_asp_minus_resunet": -0.07057637071551973,
+    "ci95": [
+      -0.13115409384590765,
+      -0.006631282145974771
+    ],
+    "rho_grev_asp_ssim": 0.0280217609785742,
+    "rho_grev_asp_grad": 0.05495042010171006
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp",
+    "target": "err_v2",
+    "rho_grev_asp_l1": -0.08862435928907103,
+    "rho_grev_resunet_l1": -0.20483917342733116,
+    "delta_asp_minus_resunet": 0.11621481413826011,
+    "ci95": [
+      0.058981602005333096,
+      0.18274192674604847
+    ],
+    "rho_grev_asp_ssim": -0.10953834684067007,
+    "rho_grev_asp_grad": -0.1883547100804638
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp",
+    "target": "err_v1",
+    "rho_grev_asp_l1": -0.09038527875656405,
+    "rho_grev_resunet_l1": -0.17592939459440265,
+    "delta_asp_minus_resunet": 0.08554411583783864,
+    "ci95": [
+      0.03143659632347814,
+      0.139174361011501
+    ],
+    "rho_grev_asp_ssim": -0.10220096836411946,
+    "rho_grev_asp_grad": -0.1411470738144197
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_bci",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": -0.19003259331630293,
+    "rho_grev_resunet_l1": -0.07208902721605856,
+    "delta_asp_minus_resunet": -0.11794356610024442,
+    "ci95": [
+      -0.2137954107411843,
+      -0.030654415083264303
+    ],
+    "rho_grev_asp_ssim": -0.3253097051674857,
+    "rho_grev_asp_grad": -0.22023968564185356
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_bci",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.3493240091320958,
+    "rho_grev_resunet_l1": 0.28977655495751325,
+    "delta_asp_minus_resunet": 0.05954745417458255,
+    "ci95": [
+      0.008384615978186112,
+      0.12141284250092452
+    ],
+    "rho_grev_asp_ssim": 0.22619178040391333,
+    "rho_grev_asp_grad": 0.26387677611002053
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_bci",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.1472203474752886,
+    "rho_grev_resunet_l1": 0.13587656426539116,
+    "delta_asp_minus_resunet": 0.011343783209897434,
+    "ci95": [
+      -0.026704632570751875,
+      0.05199160209939459
+    ],
+    "rho_grev_asp_ssim": 0.12854656346233204,
+    "rho_grev_asp_grad": 0.09326670298235663
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_bci",
+    "target": "err_v1",
+    "rho_grev_asp_l1": 0.27207634372065165,
+    "rho_grev_resunet_l1": 0.14502814087223795,
+    "delta_asp_minus_resunet": 0.12704820284841367,
+    "ci95": [
+      0.062189873095763556,
+      0.19635443992834298
+    ],
+    "rho_grev_asp_ssim": 0.2780093978917891,
+    "rho_grev_asp_grad": 0.2214295782765644
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_mist",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": 0.10006325231029702,
+    "rho_grev_resunet_l1": 0.041017247586848535,
+    "delta_asp_minus_resunet": 0.059046004723448446,
+    "ci95": [
+      0.010702112484218354,
+      0.1064267700616312
+    ],
+    "rho_grev_asp_ssim": -0.019618974984712743,
+    "rho_grev_asp_grad": 0.05901926133089658
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_mist",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.15937002958106242,
+    "rho_grev_resunet_l1": 0.2383978770996329,
+    "delta_asp_minus_resunet": -0.07902784751857048,
+    "ci95": [
+      -0.12014395609643339,
+      -0.03919951336348727
+    ],
+    "rho_grev_asp_ssim": 0.02867873537071948,
+    "rho_grev_asp_grad": 0.07087454582363163
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_mist",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.09872219495444852,
+    "rho_grev_resunet_l1": 0.01659036736644918,
+    "delta_asp_minus_resunet": 0.08213182758799935,
+    "ci95": [
+      0.04679699274738263,
+      0.12080266464305792
+    ],
+    "rho_grev_asp_ssim": 0.016107442670477087,
+    "rho_grev_asp_grad": 0.09252733813125005
+  },
+  {
+    "cohort": "IHC4BC-HER2",
+    "generator": "asp_mist",
+    "target": "err_v1",
+    "rho_grev_asp_l1": -0.03170822170172908,
+    "rho_grev_resunet_l1": -0.08709195922923463,
+    "delta_asp_minus_resunet": 0.05538373752750553,
+    "ci95": [
+      0.005329108027849467,
+      0.10740044472638803
+    ],
+    "rho_grev_asp_ssim": -0.11027899089705624,
+    "rho_grev_asp_grad": -0.01588954346911406
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "resunet",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": 0.07488898944349483,
+    "rho_grev_resunet_l1": -0.10845917434940358,
+    "delta_asp_minus_resunet": 0.18334816379289842,
+    "ci95": [
+      0.100489012306002,
+      0.2638540266586625
+    ],
+    "rho_grev_asp_ssim": 0.06929810803572815,
+    "rho_grev_asp_grad": -0.00508405061328299
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "resunet",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.10881441062037463,
+    "rho_grev_resunet_l1": 0.24378641012458122,
+    "delta_asp_minus_resunet": -0.13497199950420655,
+    "ci95": [
+      -0.20057594931275816,
+      -0.073907874213945
+    ],
+    "rho_grev_asp_ssim": -0.0027018014029508565,
+    "rho_grev_asp_grad": -0.023885100648838115
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "resunet",
+    "target": "err_v2",
+    "rho_grev_asp_l1": -0.06925631180136751,
+    "rho_grev_resunet_l1": -0.11120268848508978,
+    "delta_asp_minus_resunet": 0.04194637668372225,
+    "ci95": [
+      -0.018342695547976427,
+      0.10128411684937079
+    ],
+    "rho_grev_asp_ssim": 0.07997664655264952,
+    "rho_grev_asp_grad": -0.0017833103309182873
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "resunet",
+    "target": "err_v1",
+    "rho_grev_asp_l1": -0.1298433174872201,
+    "rho_grev_resunet_l1": -0.13091726966344097,
+    "delta_asp_minus_resunet": 0.0010739521762208335,
+    "ci95": [
+      -0.053262065141962314,
+      0.05368573590979104
+    ],
+    "rho_grev_asp_ssim": 0.09436102308054013,
+    "rho_grev_asp_grad": 0.06942322123561695
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": -0.054618086412156916,
+    "rho_grev_resunet_l1": -0.058555429053711076,
+    "delta_asp_minus_resunet": 0.003937342641554168,
+    "ci95": [
+      -0.054284589412358246,
+      0.0578925572774773
+    ],
+    "rho_grev_asp_ssim": -0.1535171763243382,
+    "rho_grev_asp_grad": 0.0017732199243232502
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.08478411071567456,
+    "rho_grev_resunet_l1": 0.22397857923491762,
+    "delta_asp_minus_resunet": -0.13919446851924305,
+    "ci95": [
+      -0.1921796021830262,
+      -0.0868847844885349
+    ],
+    "rho_grev_asp_ssim": -0.16654179982920508,
+    "rho_grev_asp_grad": -0.16245545735988584
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.004380240964213864,
+    "rho_grev_resunet_l1": -0.07029342040430055,
+    "delta_asp_minus_resunet": 0.07467366136851443,
+    "ci95": [
+      0.03044572008432441,
+      0.11615728797192312
+    ],
+    "rho_grev_asp_ssim": 0.05010589136232036,
+    "rho_grev_asp_grad": -0.00906789835662009
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp",
+    "target": "err_v1",
+    "rho_grev_asp_l1": -0.04371194411747537,
+    "rho_grev_resunet_l1": -0.1334917081743017,
+    "delta_asp_minus_resunet": 0.08977976405682632,
+    "ci95": [
+      0.04027567417553203,
+      0.13993269621802715
+    ],
+    "rho_grev_asp_ssim": 0.05728878173017423,
+    "rho_grev_asp_grad": 0.016792730251308126
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp_bci",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": -0.015129410589484945,
+    "rho_grev_resunet_l1": -0.00924470493079626,
+    "delta_asp_minus_resunet": -0.005884705658688667,
+    "ci95": [
+      -0.0368523497519497,
+      0.022641187162490122
+    ],
+    "rho_grev_asp_ssim": -0.03199986996093925,
+    "rho_grev_asp_grad": -0.055103464729645925
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp_bci",
+    "target": "dab_under",
+    "rho_grev_asp_l1": 0.18833480211679468,
+    "rho_grev_resunet_l1": 0.23699271672810895,
+    "delta_asp_minus_resunet": -0.04865791461131431,
+    "ci95": [
+      -0.06882334308677891,
+      -0.03068515076306125
+    ],
+    "rho_grev_asp_ssim": 0.024770500701208335,
+    "rho_grev_asp_grad": 0.013663055792002186
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp_bci",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.073955881876087,
+    "rho_grev_resunet_l1": 0.10541890612921113,
+    "delta_asp_minus_resunet": -0.03146302425312414,
+    "ci95": [
+      -0.05679399965820691,
+      -0.007056096626026857
+    ],
+    "rho_grev_asp_ssim": -0.03783766956675242,
+    "rho_grev_asp_grad": -0.12004663106838821
+  },
+  {
+    "cohort": "MIST-HER2",
+    "generator": "asp_bci",
+    "target": "err_v1",
+    "rho_grev_asp_l1": 0.09009899282882407,
+    "rho_grev_resunet_l1": 0.1272303099771924,
+    "delta_asp_minus_resunet": -0.03713131714836833,
+    "ci95": [
+      -0.05849766676443106,
+      -0.01654591032623271
+    ],
+    "rho_grev_asp_ssim": -0.03556560775994608,
+    "rho_grev_asp_grad": -0.10975310241667616
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "resunet",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": 0.10457539917094595,
+    "rho_grev_resunet_l1": 0.03522352510677435,
+    "delta_asp_minus_resunet": 0.06935187406417158,
+    "ci95": [
+      -0.024357997778724803,
+      0.16446674143525772
+    ],
+    "rho_grev_asp_ssim": 0.17389902738715757,
+    "rho_grev_asp_grad": -0.0318034838057448
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "resunet",
+    "target": "dab_under",
+    "rho_grev_asp_l1": -0.07019093620955659,
+    "rho_grev_resunet_l1": -0.02806177898456304,
+    "delta_asp_minus_resunet": -0.04212915722499356,
+    "ci95": [
+      -0.09910912455886946,
+      0.014297415394141429
+    ],
+    "rho_grev_asp_ssim": -0.0900165163487153,
+    "rho_grev_asp_grad": -0.029325768883923926
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "resunet",
+    "target": "err_v2",
+    "rho_grev_asp_l1": -0.06734966285990025,
+    "rho_grev_resunet_l1": -0.07225015372453947,
+    "delta_asp_minus_resunet": 0.004900490864639222,
+    "ci95": [
+      -0.04862343543868062,
+      0.0569732099477852
+    ],
+    "rho_grev_asp_ssim": 0.23634113998589068,
+    "rho_grev_asp_grad": 0.19811990742704766
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "resunet",
+    "target": "err_v1",
+    "rho_grev_asp_l1": 0.08060254206702698,
+    "rho_grev_resunet_l1": 0.08442950615808147,
+    "delta_asp_minus_resunet": -0.003826964091054505,
+    "ci95": [
+      -0.04233113980460379,
+      0.03606007149429125
+    ],
+    "rho_grev_asp_ssim": 0.022063125786175985,
+    "rho_grev_asp_grad": -0.017877454750210124
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": -0.06885560103883692,
+    "rho_grev_resunet_l1": -0.03658487164392024,
+    "delta_asp_minus_resunet": -0.0322707293949167,
+    "ci95": [
+      -0.057534297503991416,
+      -0.005170484019267469
+    ],
+    "rho_grev_asp_ssim": -0.05890693369763098,
+    "rho_grev_asp_grad": -0.011507598431583705
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp",
+    "target": "dab_under",
+    "rho_grev_asp_l1": -0.24892322293922853,
+    "rho_grev_resunet_l1": -0.2028145472392298,
+    "delta_asp_minus_resunet": -0.046108675699998714,
+    "ci95": [
+      -0.0745129581325239,
+      -0.022450992769382047
+    ],
+    "rho_grev_asp_ssim": -0.09217626302964069,
+    "rho_grev_asp_grad": -0.08211694969963848
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp",
+    "target": "err_v2",
+    "rho_grev_asp_l1": 0.017726708426388252,
+    "rho_grev_resunet_l1": 0.005924271877893249,
+    "delta_asp_minus_resunet": 0.011802436548495002,
+    "ci95": [
+      -0.01042570444673982,
+      0.03314801092320162
+    ],
+    "rho_grev_asp_ssim": 0.0169947825098857,
+    "rho_grev_asp_grad": -0.03273814928287137
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp",
+    "target": "err_v1",
+    "rho_grev_asp_l1": 0.032601414877765356,
+    "rho_grev_resunet_l1": 0.02588931459241334,
+    "delta_asp_minus_resunet": 0.006712100285352018,
+    "ci95": [
+      -0.015361885821575714,
+      0.02993370480652642
+    ],
+    "rho_grev_asp_ssim": 0.004434121760329762,
+    "rho_grev_asp_grad": -0.05467146001036297
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp_mist",
+    "target": "abs_dab_error",
+    "rho_grev_asp_l1": -0.020196407154555923,
+    "rho_grev_resunet_l1": -0.1528362012962012,
+    "delta_asp_minus_resunet": 0.13263979414164528,
+    "ci95": [
+      0.09975449411826876,
+      0.16435187990702976
+    ],
+    "rho_grev_asp_ssim": -0.12841269499964886,
+    "rho_grev_asp_grad": -0.12012042626796796
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp_mist",
+    "target": "dab_under",
+    "rho_grev_asp_l1": -0.13377615362185555,
+    "rho_grev_resunet_l1": -0.13311557454196443,
+    "delta_asp_minus_resunet": -0.0006605790798911021,
+    "ci95": [
+      -0.04127344982525719,
+      0.036716710938940356
+    ],
+    "rho_grev_asp_ssim": -0.10338606164301956,
+    "rho_grev_asp_grad": -0.0811243158695726
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp_mist",
+    "target": "err_v2",
+    "rho_grev_asp_l1": -0.013262574372384494,
+    "rho_grev_resunet_l1": 0.020795930648371184,
+    "delta_asp_minus_resunet": -0.03405850502075568,
+    "ci95": [
+      -0.06397336171825606,
+      -0.008138962182526868
+    ],
+    "rho_grev_asp_ssim": -0.15319277405453555,
+    "rho_grev_asp_grad": -0.2111955690282757
+  },
+  {
+    "cohort": "HER2match",
+    "generator": "asp_mist",
+    "target": "err_v1",
+    "rho_grev_asp_l1": -0.013390981637591275,
+    "rho_grev_resunet_l1": 0.0032338304159479823,
+    "delta_asp_minus_resunet": -0.01662481205353925,
+    "ci95": [
+      -0.04489304766831227,
+      0.010824352300605564
+    ],
+    "rho_grev_asp_ssim": -0.17621400871728593,
+    "rho_grev_asp_grad": -0.2172000686579793
+  }
+]

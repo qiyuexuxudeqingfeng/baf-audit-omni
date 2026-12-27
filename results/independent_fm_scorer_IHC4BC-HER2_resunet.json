@@ -1,0 +1,56 @@
+{
+  "cohort": "IHC4BC-HER2",
+  "generator": "resunet",
+  "scorer_backbone": "owkin/phikon (ViT-B/16, trained strictly on real IHC OOF)",
+  "n_slides": 52,
+  "n_positive": 18,
+  "real_ihc": {
+    "auroc": 0.9934640522875817,
+    "ci95": [
+      0.9747895374365962,
+      1.0
+    ],
+    "n_boot_valid": 4000
+  },
+  "virtual_ihc": {
+    "auroc": 0.4624183006535948,
+    "ci95": [
+      0.29823955048912604,
+      0.6299896580940989
+    ],
+    "n_boot_valid": 4000
+  },
+  "he_through_real_ihc_probe": {
+    "auroc": 0.33986928104575165,
+    "ci95": [
+      0.17972260224654377,
+      0.5250086405529955
+    ],
+    "n_boot_valid": 4000
+  },
+  "he_native_own_probe": {
+    "auroc": 0.7238562091503268,
+    "ci95": [
+      0.5562492972263867,
+      0.8740046138072454
+    ],
+    "n_boot_valid": 4000
+  },
+  "paired_vihc_minus_he_transfer": {
+    "delta": 0.12254901960784315,
+    "ci95": [
+      -0.051145833333333446,
+      0.29687736742424237
+    ],
+    "p_boot_two_sided": 0.1715
+  },
+  "paired_vihc_minus_he_native": {
+    "delta": -0.261437908496732,
+    "ci95": [
+      -0.4162779106858054,
+      -0.1015610314849624
+    ],
+    "p_boot_two_sided": 0.001
+  },
+  "slide_spearman_vihc_vs_real": 0.22359771194399383
+}

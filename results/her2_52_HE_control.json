@@ -1,0 +1,95 @@
+{
+  "n_slides": 52,
+  "n_positive": 18,
+  "n_negative": 34,
+  "n_patches": 16287,
+  "fold_overlap": 0,
+  "legacy_od_formula": {
+    "real_ihc": {
+      "auroc": 0.9869281045751633,
+      "ci95": [
+        0.957983193277311,
+        1.0
+      ],
+      "n_boot_valid": 4000
+    },
+    "virtual_ihc_resunet": {
+      "auroc": 0.7467320261437908,
+      "ci95": [
+        0.5980392156862745,
+        0.879094450280112
+      ],
+      "n_boot_valid": 4000
+    },
+    "he_control": {
+      "auroc": 0.36437908496732024,
+      "ci95": [
+        0.2031550480769231,
+        0.5392488076311608
+      ],
+      "n_boot_valid": 4000
+    },
+    "he_brightness": {
+      "auroc": 0.44771241830065356,
+      "ci95": [
+        0.29242579202223523,
+        0.6044684460706132
+      ],
+      "n_boot_valid": 4000
+    },
+    "paired_virtual_minus_he": {
+      "delta_auroc": 0.3823529411764705,
+      "ci95": [
+        0.17028401080827066,
+        0.578125
+      ],
+      "p_boot_two_sided": 0.0,
+      "n_boot_valid": 4000
+    },
+    "archived_virtual_ihc_resunet": {
+      "auroc": 0.7450980392156863,
+      "ci95": [
+        0.5945734797297297,
+        0.8786517246194666
+      ],
+      "n_boot_valid": 4000
+    }
+  },
+  "ruifrok_johnston_hed": {
+    "real_ihc": {
+      "auroc": 0.9869281045751633,
+      "ci95": [
+        0.957983193277311,
+        1.0
+      ],
+      "n_boot_valid": 4000
+    },
+    "virtual_ihc_resunet": {
+      "auroc": 0.7483660130718954,
+      "ci95": [
+        0.5996719740527789,
+        0.8807404540763675
+      ],
+      "n_boot_valid": 4000
+    },
+    "he_control": {
+      "auroc": 0.4068627450980392,
+      "ci95": [
+        0.24847932449494955,
+        0.5734374999999999
+      ],
+      "n_boot_valid": 4000
+    },
+    "paired_virtual_minus_he": {
+      "delta_auroc": 0.3415032679738562,
+      "ci95": [
+        0.17261391625615757,
+        0.5082458770614693
+      ],
+      "p_boot_two_sided": 0.0,
+      "n_boot_valid": 4000
+    }
+  },
+  "mean_abs_diff_vs_archived_real_dab": 6.829500030406901e-10,
+  "mean_abs_diff_vs_archived_fake_dab": 0.0008784727289058161
+}
