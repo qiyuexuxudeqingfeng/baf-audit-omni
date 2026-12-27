@@ -1,0 +1,75 @@
+{
+  "pixel_metrics": {
+    "IHC4BC-ER_2fold_OOF": {
+      "n_patches": 2145,
+      "n_wsis": 59,
+      "lap_pred_mean": 362.8,
+      "lap_gt_mean": 1449.5,
+      "lap_ratio_pct": 25.0,
+      "ssim_mean": 0.4473,
+      "dab_mae": 0.0051,
+      "dab_gt_mean": 0.0081,
+      "dab_pred_mean": 0.0043,
+      "dab_pearson_r": 0.1729,
+      "dab_within_wsi_spearman": 0.4082
+    },
+    "MIST-ER_ZS_f0": {
+      "n_patches": 981,
+      "n_wsis": 56,
+      "lap_pred_mean": 977.2,
+      "lap_gt_mean": 974.7,
+      "lap_ratio_pct": 100.3,
+      "ssim_mean": 0.1591,
+      "dab_mae": 0.0189,
+      "dab_gt_mean": 0.0271,
+      "dab_pred_mean": 0.0188,
+      "dab_pearson_r": -0.1387,
+      "dab_within_wsi_spearman": -0.2818
+    }
+  },
+  "nuclear_dab_metrics": {
+    "IHC4BC-ER_2fold_OOF": {
+      "nuc_dab_pearson_r": 0.1648,
+      "nuc_dab_mae": 0.0078,
+      "bg_false_dab_mean": 0.0016,
+      "nuc_dab_within_wsi_rho": 0.137
+    },
+    "MIST-ER_ZS_f0": {
+      "nuc_dab_pearson_r": -0.0376,
+      "nuc_dab_mae": 0.0225,
+      "bg_false_dab_mean": 0.01103,
+      "nuc_dab_within_wsi_rho": -0.1209
+    }
+  },
+  "fm_cosine_3fm": {
+    "phikonv1": {
+      "IHC4BC-ER_cos_vr": 0.6337,
+      "MIST-ER_cos_vr": 0.3711
+    },
+    "phikonv2": {
+      "IHC4BC-ER_cos_vr": 0.5947,
+      "MIST-ER_cos_vr": 0.3433
+    },
+    "midnight": {
+      "IHC4BC-ER_cos_vr": 0.5739,
+      "MIST-ER_cos_vr": 0.281
+    }
+  },
+  "cross_fm_audit": {
+    "IHC4BC-ER_2fold_OOF": {
+      "v2_on_err_v1_rho": 0.2851,
+      "v1_on_err_v2_rho": 0.3051
+    },
+    "MIST-ER_ZS_f0": {
+      "v2_on_err_v1_rho": 0.0952,
+      "v1_on_err_v2_rho": -0.1252
+    }
+  },
+  "uncertainty_k4": {
+    "IHC4BC-ER_dab_std_mean": 0.00051,
+    "MIST-ER_dab_std_mean": 0.00138,
+    "IHC4BC-ER_ds_vs_dab_under": 0.2647,
+    "MIST-ER_ds_vs_dab_under": 0.2553
+  },
+  "elapsed_sec": 5674.3
+}
